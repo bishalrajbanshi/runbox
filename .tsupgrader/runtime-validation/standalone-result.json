@@ -1,0 +1,196 @@
+{
+  "planHash": "24737fd5e3bc20bb934e00f3e62855b7ac9fe3dcbf1fe42f2d59402d16779863",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-15T16:28:14.6427130Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 273,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\n\u003E runbox@0.0.1 prebuild /Users/bishal/Developer/Personal-Work/runbox\n\u003E prisma generate\n\nLoaded Prisma config from prisma7.config.ts.\n\nPrisma schema loaded from prisma/schema.prisma.\n\n\u2714 Generated Prisma Client (7.10.1) to ./src/generated/prisma in 7ms\n\n\n\u003E runbox@0.0.1 build /Users/bishal/Developer/Personal-Work/runbox\n\u003E nest build\n\n",
+        "durationMs": 2194
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 1,
+        "outputSample": "\n\u003E runbox@0.0.1 test:e2e /Users/bishal/Developer/Personal-Work/runbox\n\u003E vitest run --config ./vitest.config.e2e.ts\n\n\n RUN  v4.1.12 /Users/bishal/Developer/Personal-Work/runbox\n\n\u001B[31m[Nest] 48092  - \u001B[39m15/12/2026, 10:13:08 pm \u001B[31m  ERROR\u001B[39m \u001B[38;5;3m[DatabaseModule] \u001B[39m\u001B[31mFailed to connect to PostgreSQL.\u001B[39m\n\u001B[31m[Nest] 48092  - \u001B[39m15/12/2026, 10:13:08 pm \u001B[31m  ERROR\u001B[39m \u001B[38;5;3m[DatabaseModule] \u001B[39m\u001B[31mDatabase connection error: \nInvalid \u0060prisma.$queryRaw()\u0060 invocation:\n\n\nRaw query failed. Code: \u006028000\u0060. Message: \u0060role \u0022localhost\u0022 does not exist\u0060\u001B[39m\n \u276F test/app.e2e-spec.ts (1 test | 1 failed) 90ms\n     \u00D7 / (GET) 89ms\n\n\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF Failed Tests 1 \u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\n\n FAIL  test/app.e2e-spec.ts \u003E AppController (e2e) \u003E / (GET)\nPrismaClientKnownRequestError: \nInvalid \u0060prisma.$queryRaw()\u0060 invocation:\n\n\nRaw query failed. Code: \u006028000\u0060. Message: \u0060role \u0022localhost\u0022 does not exist\u0060\n \u276F vn.handleRequestError node_modules/.pnpm/@prisma\u002Bclient@7.10.1_prisma@7.10.1_@types\u002Bnode@24.19.5_@types\u002Breact@19.3.4_magicast@0._c0a9924cae5e379cf83e2991f49220bd/node_modules/@prisma/client/src/runtime/RequestHandler.ts:238:12\n \u276F vn.handleAndLogRequestError node_modules/.pnpm/@prisma\u002Bclient@7.10.1_prisma@7.10.1_@types\u002Bnode@24.19.5_@types\u002Breact@19.3.4_magicast@0._c0a9924cae5e379cf83e2991f49220bd/node_modules/@prisma/client/src/runtime/RequestHandler.ts:184:11\n \u276F vn.request node_modules/.pnpm/@prisma\u002Bclient@7.10.1_prisma@7.10.1_@types\u002Bnode@24.19.5_@types\u002Breact@19.3.4_magicast@0._c0a9924cae5e379cf83e2991f49220bd/node_modules/@prisma/client/src/runtime/RequestHandler.ts:153:11\n \u276F a node_modules/.pnpm/@prisma\u002Bclient@7.10.1_prisma@7.10.1_@types\u002Bnode@24.19.5_@types\u002Breact@19.3.4_magicast@0._c0a9924cae5e379cf83e2991f49220bd/node_modules/@prisma/client/src/runtime/getPrismaClient.ts:1012:23\n \u276F PostgresConnection.onModuleInit src/shared/infrastructure/database/postgress/connection.ts:23:22\n     21|     try {\n     22|       await this.client.$connect();\n     23|       const result = await this.client.$queryRaw\u003CArray\u003C{ result: numbe\u2026\n       |                      ^\n     24|       if (result[0]?.result !== 1) {\n     25|         throw new Error(\u0027PostgreSQL connectivity check returned an une\u2026\n \u276F callModuleInitHook node_modules/.pnpm/@nestjs\u002Bcore@12.7.0_@nestjs\u002Bcommon@12.7.0_reflect-metadata@0.2.2_rxjs@7.8.2__@nestjs\u002Bpl_c92bcb5b1345a3a270c8228ed35cbdfc/node_modules/@nestjs/core/hooks/on-module-init.hook.js:37:9\n \u276F Proxy.callInitHook node_modules/.pnpm/@nestjs\u002Bcore@12.7.0_@nestjs\u002Bcommon@12.7.0_reflect-metadata@0.2.2_rxjs@7.8.2__@nestjs\u002Bpl_c92bcb5b1345a3a270c8228ed35cbdfc/node_modules/@nestjs/core/nest-application-context.js:285:13\n \u276F Proxy.init node_modules/.pnpm/@nestjs\u002Bcore@12.7.0_@nestjs\u002Bcommon@12.7.0_reflect-metadata@0.2.2_rxjs@7.8.2__@nestjs\u002Bpl_c92bcb5b1345a3a270c8228ed35cbdfc/node_modules/@nestjs/core/nest-application.js:138:13\n\n\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF\u23AF[1/1]\u23AF\n\n\n Test Files  1 failed (1)\n      Tests  1 failed (1)\n   Start at  22:13:07\n   Duration  357ms (transform 32ms, setup 0ms, import 181ms, tests 90ms, environment 0ms)\n\n\u2009ELIFECYCLE\u2009 Command failed with exit code 1.\n",
+        "durationMs": 1254,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 1,
+          "testsPassed": 0,
+          "testsFailed": 1,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "lint",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\n\u003E runbox@0.0.1 lint /Users/bishal/Developer/Personal-Work/runbox\n\u003E oxlint --type-aware src/ test/ -- --quiet\n\nsrc/shared/presentation/http/utils/paginationParser.ts:10:53: warning typescript(no-base-to-string): \u0027query.page ?? 1\u0027 will use Object\u0027s default stringification format (\u0027[object Object]\u0027) when stringified. help: Consider picking a property (e.g. \u0060user.name\u0060), using a formatter (or \u0060JSON.stringify\u0060), or implementing a custom \u0060toString()\u0060/\u0060toLocaleString()\u0060 on the type.\nsrc/shared/presentation/http/utils/response.ts:12:27: warning typescript(no-redundant-type-constituents): \u0027unknown\u0027 overrides all other types in this union type.\nsrc/shared/presentation/http/utils/paginationParser.ts:13:42: warning typescript(no-base-to-string): \u0027query.limit ?? query.perPage ?? 10\u0027 will use Object\u0027s default stringification format (\u0027[object Object]\u0027) when stringified. help: Consider picking a property (e.g. \u0060user.name\u0060), using a formatter (or \u0060JSON.stringify\u0060), or implementing a custom \u0060toString()\u0060/\u0060toLocaleString()\u0060 on the type.\nsrc/shared/presentation/http/utils/response.ts:90:28: warning typescript(no-redundant-type-constituents): \u0027unknown\u0027 overrides all other types in this union type.\nsrc/shared/presentation/http/utils/paginationParser.ts:20:16: warning typescript(no-base-to-string): \u0027query.sortOrder ?? \u0027desc\u0027\u0027 will use Object\u0027s default stringification format (\u0027[object Object]\u0027) when stringified. help: Consider picking a property (e.g. \u0060user.name\u0060), using a formatter (or \u0060JSON.stringify\u0060), or implementing a custom \u0060toString()\u0060/\u0060toLocaleString()\u0060 on the type.\nsrc/shared/presentation/http/utils/response.ts:109:18: warning typescript(no-base-to-string): \u0027error || message\u0027 will use Object\u0027s default stringification format (\u0027[object Object]\u0027) when stringified. help: Consider picking a property (e.g. \u0060user.name\u0060), using a formatter (or \u0060JSON.stringify\u0060), or implementing a custom \u0060toString()\u0060/\u0060toLocaleString()\u0060 on the type.\n",
+        "durationMs": 1135
+      },
+      {
+        "name": "root-route",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 1,
+        "outputSample": "server exited before responding (exit=1)\n--- server output ---\n\n\u003E runbox@0.0.1 start:prod /Users/bishal/Developer/Personal-Work/runbox\n\u003E node dist/main\n\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[NestFactory] \u001B[39m\u001B[32mStarting Nest application...\u001B[39m\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[InstanceLoader] \u001B[39m\u001B[32mConfigLoadedModule dependencies initialized\u001B[39m\u001B[38;5;3m \u002B5ms\u001B[39m\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[InstanceLoader] \u001B[39m\u001B[32mConfigHostModule dependencies initialized\u001B[39m\u001B[38;5;3m \u002B0ms\u001B[39m\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[InstanceLoader] \u001B[39m\u001B[32mDiscoveryModule dependencies initialized\u001B[39m\u001B[38;5;3m \u002B0ms\u001B[39m\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[InstanceLoader] \u001B[39m\u001B[32mAppModule dependencies initialized\u001B[39m\u001B[38;5;3m \u002B1ms\u001B[39m\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[InstanceLoader] \u001B[39m\u001B[32mConfigModule dependencies initialized\u001B[39m\u001B[38;5;3m \u002B0ms\u001B[39m\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[InstanceLoader] \u001B[39m\u001B[32mDatabaseModule dependencies initialized\u001B[39m\u001B[38;5;3m \u002B25ms\u001B[39m\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[InstanceLoader] \u001B[39m\u001B[32mObserveModule dependencies initialized\u001B[39m\u001B[38;5;3m \u002B0ms\u001B[39m\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[RoutesResolver] \u001B[39m\u001B[32mAppController {/}:\u001B[39m\u001B[38;5;3m \u002B1ms\u001B[39m\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[RouterExplorer] \u001B[39m\u001B[32mMapped {/, GET} route\u001B[39m\u001B[38;5;3m \u002B1ms\u001B[39m\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[ObserveAgentWorker] \u001B[39m\u001B[32mObserve is installed but not connected yet: appKey and appSecret are still the placeholders from nest new, so no telemetry is sent. Run npx @nestjs/observe link in this project to connect it, or see what this app will look like first: https://www.observe-demo.nestjs.com/dashboard\u001B[39m\n\u001B[32m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[32m    LOG\u001B[39m \u001B[38;5;3m[DatabaseModule] \u001B[39m\u001B[32mInitializing PostgreSQL connection...\u001B[39m\n\u001B[31m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[31m  ERROR\u001B[39m \u001B[38;5;3m[DatabaseModule] \u001B[39m\u001B[31mFailed to connect to PostgreSQL.\u001B[39m\n\u001B[31m[Nest] 48172  - \u001B[39m15/12/2026, 10:13:09 pm \u001B[31m  ERROR\u001B[39m \u001B[38;5;3m[DatabaseModule] \u001B[39m\u001B[31mDatabase connection error: \nInvalid \u0060prisma.$queryRaw()\u0060 invocation:\n\n\nRaw query failed. Code: \u006028000\u0060. Message: \u0060role \u0022localhost\u0022 does not exist\u0060\u001B[39m\n/Users/bishal/Developer/Personal-Work/runbox/node_modules/.pnpm/@prisma\u002Bclient@7.10.1_prisma@7.10.1_@types\u002Bnode@24.19.5_@types\u002Breact@19.3.4_magicast@0._c0a9924cae5e379cf83e2991f49220bd/node_modules/@prisma/client/runtime/client.js:65\n\u0060)}var zi=({clientMethod:e,activeProvider:t,clientVersion:r})=\u003En=\u003E{let i=\u0022\u0022,o;if(Ur(n))i=n.sql,o={values:It(n.values,r),__prismaRawParameters__:!0};else if(Array.isArray(n)){let[s,...a]=n;i=s,o={values:It(a||[],r),__prismaRawParameters__:!0}}else switch(t){case\u0022sqlite\u0022:case\u0022mysql\u0022:{i=n.sql,o={values:It(n.values,r),__prismaRawParameters__:!0};break}case\u0022cockroachdb\u0022:case\u0022postgresql\u0022:case\u0022postgres\u0022:{i=n.text,o={values:It(n.values,r),__prismaRawParameters__:!0};break}case\u0022sqlserver\u0022:{i=Al(n),o={values:It(n.values,r),__prismaRawParameters__:!0};break}default:throw new Error(\u0060The ${t} provider does not support ${e}\u0060)}return o?.values?Ol(\u0060prisma.${e}(${i}, ${o.values})\u0060):Ol(\u0060prisma.${e}(${i})\u0060),{query:i,parameters:o}},Dl={requestArgsToMiddlewareArgs(e){return[e.strings,...e.values]},middlewareArgsToRequestArgs(e){let[t,...r]=e;return new Nl.Sql(t,r)}},Ml={requestArgsToMiddlewareArgs(e){return[e]},middlewareArgsToRequestArgs(e){return e[0]}};function Hi(e){return function(r,n){let i,o=(s=e)=\u003E{try{return s===void 0||s?.kind===\u0022itx\u0022?i??=Fl(r(s)):Fl(r(s))}catch(a){return Promise.reject(a)}};return{get spec(){return n},then(s,a){return o().then(s,a)},catc\n\u2026[truncated]",
+        "durationMs": 5276
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/pnpm",
+        "args": [
+          "install",
+          "--frozen-lockfile"
+        ],
+        "cwd": "/Users/bishal/Developer/Personal-Work/runbox",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/node",
+        "nodeVersion": "v24.22.0",
+        "packageManager": "pnpm",
+        "packageManagerExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/pnpm",
+        "packageManagerVersion": "10.34.5",
+        "cleanup": {
+          "RootProcessId": 47964,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "build",
+        "resolvedExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/pnpm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "/Users/bishal/Developer/Personal-Work/runbox",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/node",
+        "nodeVersion": "v24.22.0",
+        "packageManager": "pnpm",
+        "packageManagerExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/pnpm",
+        "packageManagerVersion": "10.34.5",
+        "cleanup": {
+          "RootProcessId": 47965,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/pnpm",
+        "args": [
+          "run",
+          "test:e2e"
+        ],
+        "cwd": "/Users/bishal/Developer/Personal-Work/runbox",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/node",
+        "nodeVersion": "v24.22.0",
+        "packageManager": "pnpm",
+        "packageManagerExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/pnpm",
+        "packageManagerVersion": "10.34.5",
+        "cleanup": {
+          "RootProcessId": 48030,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "lint",
+        "resolvedExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/pnpm",
+        "args": [
+          "run",
+          "lint",
+          "--",
+          "--quiet"
+        ],
+        "cwd": "/Users/bishal/Developer/Personal-Work/runbox",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/node",
+        "nodeVersion": "v24.22.0",
+        "packageManager": "pnpm",
+        "packageManagerExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/pnpm",
+        "packageManagerVersion": "10.34.5",
+        "cleanup": {
+          "RootProcessId": 48102,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "root-route",
+        "resolvedExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/pnpm",
+        "args": [
+          "run",
+          "start:prod"
+        ],
+        "cwd": "/Users/bishal/Developer/Personal-Work/runbox",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/node",
+        "nodeVersion": "v24.22.0",
+        "packageManager": "pnpm",
+        "packageManagerExecutable": "/Users/bishal/.nvm/versions/node/v24.22.0/bin/pnpm",
+        "packageManagerVersion": "10.34.5",
+        "cleanup": {
+          "RootProcessId": 48161,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}
